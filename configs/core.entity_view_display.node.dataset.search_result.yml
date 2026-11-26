@@ -70,6 +70,7 @@ dependencies:
     - field.field.node.dataset.field_tags
     - field.field.node.dataset.field_technical_info
     - field.field.node.dataset.field_temporal_subject
+    - field.field.node.dataset.field_terms_agreement
     - field.field.node.dataset.field_version
     - node.type.dataset
   module:
@@ -242,6 +243,7 @@ hidden:
   field_tags: true
   field_technical_info: true
   field_temporal_subject: true
+  field_terms_agreement: true
   field_version: true
   langcode: true
   search_api_excerpt: true

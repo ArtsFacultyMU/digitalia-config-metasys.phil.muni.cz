@@ -69,6 +69,7 @@ dependencies:
     - field.field.node.dataset.field_tags
     - field.field.node.dataset.field_technical_info
     - field.field.node.dataset.field_temporal_subject
+    - field.field.node.dataset.field_terms_agreement
     - field.field.node.dataset.field_version
     - node.type.dataset
   module:
@@ -709,6 +710,16 @@ content:
       link: true
     third_party_settings: {  }
     weight: 12
+    region: content
+  field_terms_agreement:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 54
     region: content
   field_version:
     type: string

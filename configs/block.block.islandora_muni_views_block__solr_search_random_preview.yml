@@ -12,7 +12,7 @@ dependencies:
 id: islandora_muni_views_block__solr_search_random_preview
 theme: islandora_muni
 region: content
-weight: 0
+weight: -20
 provider: null
 plugin: 'views_block:solr_search-random_preview'
 settings:

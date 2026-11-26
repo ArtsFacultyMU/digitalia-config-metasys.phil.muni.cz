@@ -70,6 +70,7 @@ dependencies:
     - field.field.node.dataset.field_tags
     - field.field.node.dataset.field_technical_info
     - field.field.node.dataset.field_temporal_subject
+    - field.field.node.dataset.field_terms_agreement
     - field.field.node.dataset.field_version
     - node.type.dataset
   module:
@@ -491,6 +492,7 @@ hidden:
   field_related_people: true
   field_representativeness: true
   field_research_questions: true
+  field_terms_agreement: true
   field_version: true
   islandora_fits_checksum: true
   langcode: true

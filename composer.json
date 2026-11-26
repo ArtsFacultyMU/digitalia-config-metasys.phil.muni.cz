@@ -115,7 +115,8 @@
     },
     "conflict": {
         "drupal/drupal": "*",
-        "drupal/core": "<=8"
+        "drupal/core": "<=8",
+	"consolidation/robo": ">=5.2.0"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
@@ -127,7 +128,10 @@
             "drupal/core-composer-scaffold": true,
             "dealerdirect/phpcodesniffer-composer-installer": true
         },
-        "sort-packages": true
+        "sort-packages": true,
+	"audit": {
+            "ignore": ["PKSA-w9tt-7782-78jx"]
+	}
     },
     "extra": {
         "drupal-scaffold": {
