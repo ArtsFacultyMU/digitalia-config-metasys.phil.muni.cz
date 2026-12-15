@@ -13,7 +13,7 @@ dependencies:
     - field.field.node.test_complex_type.field_test_subfield_2
     - node.type.test_complex_type
   module:
-    - text
+    - text_with_summary
     - user
 id: node.test_complex_type.teaser
 targetEntityType: node
@@ -32,6 +32,31 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: -20
+    region: content
+  display_media_entity_view_1:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_entity_view_3:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_original_download:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_service_file:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_thumbnail:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
     region: content
   links:
     settings: {  }

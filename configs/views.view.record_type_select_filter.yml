@@ -4,10 +4,6 @@ status: true
 dependencies:
   config:
     - taxonomy.vocabulary.islandora_models
-  content:
-    - 'taxonomy_term:islandora_models:46179ffe-e944-475e-8708-c532e1062428'
-    - 'taxonomy_term:islandora_models:a73d6b11-7d16-4eaf-a86b-105387cec1de'
-    - 'taxonomy_term:islandora_models:ad985fcc-3876-4fc5-9412-53ab5def3d7e'
   module:
     - taxonomy
     - user

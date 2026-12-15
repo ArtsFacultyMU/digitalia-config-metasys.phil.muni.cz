@@ -12,7 +12,7 @@ dependencies:
     - node.type.article
   module:
     - image
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: 83jX5ChAGdMzOxiDA_B1NjgebVMuD8lNVDgClg_QVP8
@@ -35,6 +35,16 @@ content:
     weight: 10
     region: content
   display_media_entity_view_2:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_entity_view_3:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_original_download:
     settings: {  }
     third_party_settings: {  }
     weight: 10

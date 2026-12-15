@@ -2,12 +2,8 @@ uuid: db7a512c-4267-44e9-9109-c7859db50102
 langcode: en
 status: true
 dependencies:
-  config:
-    - views.view.solr_search_content
   module:
     - context
-    - islandora
-    - views
   theme:
     - bartik
 id: bartik_views_block__solr_search_content_block_1
@@ -22,7 +18,7 @@ settings:
   label_display: '0'
   provider: views
   views_label: ''
-  items_per_page: none
+  items_per_page: null
 visibility:
   user_status:
     id: user_status
@@ -39,8 +35,3 @@ visibility:
     id: context_all
     negate: null
     values: collection
-  media_source_mimetype:
-    id: media_source_mimetype
-    negate: false
-    context_mapping: {  }
-    mimetype: ''

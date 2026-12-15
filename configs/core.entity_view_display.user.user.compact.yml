@@ -35,6 +35,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_first_names: true
   field_last_names: true
   langcode: true

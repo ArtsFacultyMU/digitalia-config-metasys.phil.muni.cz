@@ -7,7 +7,7 @@ dependencies:
     - field.field.node.page.body
     - node.type.page
   module:
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: 8BgdRtLbtQ0F__o0FHSH0Mx5fvXOra9tfT1GmNKbRYw
@@ -30,6 +30,16 @@ content:
     weight: 10
     region: content
   display_media_entity_view_2:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_entity_view_3:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_original_download:
     settings: {  }
     third_party_settings: {  }
     weight: 10

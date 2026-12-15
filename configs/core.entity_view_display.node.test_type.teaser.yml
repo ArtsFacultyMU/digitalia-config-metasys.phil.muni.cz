@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.test_type.field_test_geo
     - node.type.test_type
   module:
-    - text
+    - text_with_summary
     - user
 id: node.test_type.teaser
 targetEntityType: node
@@ -22,6 +22,31 @@ content:
       trim_length: 600
     third_party_settings: {  }
     weight: 101
+    region: content
+  display_media_entity_view_1:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_entity_view_3:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_original_download:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_service_file:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  display_media_thumbnail:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
     region: content
   links:
     settings: {  }

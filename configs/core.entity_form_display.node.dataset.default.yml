@@ -72,6 +72,7 @@ dependencies:
     - field.field.node.dataset.field_terms_agreement
     - field.field.node.dataset.field_version
     - node.type.dataset
+    - workflows.workflow.dataset_workflow
   module:
     - content_moderation
     - controlled_access_terms

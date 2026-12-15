@@ -40,7 +40,7 @@
     ],
     "require": {
         "php": "^7.4 || ^8",
-        "composer/installers": "^1.9",
+        "composer/installers": "^2",
         "cweagans/composer-patches": "^1.7",
         "discoverygarden/dgi_image_discovery": "^1",
         "drupal/admin_toolbar": "^3.1",
@@ -55,8 +55,10 @@
         "drupal/config_update": "^2.0@alpha",
         "drupal/context": "^5@RC",
         "drupal/controlled_access_terms": "^2",
-        "drupal/core-composer-scaffold": "^10.1",
-        "drupal/core-recommended": "^10.1",
+        "drupal/core-composer-scaffold": "^11",
+        "drupal/core-dev": "^11",
+        "drupal/core-project-message": "^11",
+        "drupal/core-recommended": "^11",
         "drupal/csvfile_formatter": "^1.0",
         "drupal/download_file": "^2.0",
         "drupal/eca": "^2.1",
@@ -71,7 +73,7 @@
         "drupal/flysystem": "^2.2@alpha",
         "drupal/fpa": "^4.0",
         "drupal/gcontent_moderation": "^3.0@beta",
-        "drupal/gin": "^4.1",
+        "drupal/gin": "^5",
         "drupal/grequest": "^3.2",
         "drupal/group": "^3.3",
         "drupal/group_action": "^1.2",
@@ -105,7 +107,7 @@
         "drupal/views_bulk_operations": "^4.3",
         "drupal/views_data_export": "^1.2",
         "drupal/views_field_view": "^1.0@beta",
-        "drupal/webprofiler": "^10.3",
+        "drupal/webprofiler": "^11",
         "drupal/workbench_access": "^2.0",
         "drush/drush": "^13",
         "islandora-rdm/islandora_fits": "dev-8.x-1.x as 1.x-dev",
@@ -126,8 +128,13 @@
         "allow-plugins": {
             "composer/installers": true,
             "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
             "drupal/core-composer-scaffold": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true
+            "drupal/core-project-message": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true,
+            "symfony/runtime": true,
+            "tbachert/spi": true
         },
         "sort-packages": true,
 	"audit": {
@@ -181,7 +188,8 @@
                 "PHP 8.2 deprecation warning": "assets/patches/flysystem-stream-wrapper.patch"
             },
             "drupal/core": {
-                "Fix non-unique savepoint postgresql bug": "./patches/Connection.patch"
+                "Fix non-unique savepoint postgresql bug": "./patches/Connection-11.4.12.patch",
+                "Work around cace clearing problem": "./patches/3612050-paramconverter-invalid-argument-workaround.patch"
             },
             "drupal/persistent_identifiers-persistent_identifiers": {
 		"Reenable qualifier field in configuration": "./patches/hdl.module.patch",

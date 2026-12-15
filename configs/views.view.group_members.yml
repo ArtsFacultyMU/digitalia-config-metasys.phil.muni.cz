@@ -2,6 +2,8 @@ uuid: 9dd76af2-0710-4b80-8e38-68dbf6087d2e
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.group_relationship.group_roles
   module:
     - group
     - user
@@ -578,7 +580,7 @@ display:
           admin_label: ''
           entity_type: group_relationship
           entity_field: gid
-          plugin_id: numeric
+          plugin_id: group_id
           default_action: 'access denied'
           exception:
             value: all
@@ -683,6 +685,7 @@ display:
           empty_table: true
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
