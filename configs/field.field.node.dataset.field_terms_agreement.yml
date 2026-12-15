@@ -1,0 +1,23 @@
+uuid: e9db5e88-5596-4c11-92f0-93cde1c0f9e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_terms_agreement
+    - node.type.dataset
+id: node.dataset.field_terms_agreement
+field_name: field_terms_agreement
+entity_type: node
+bundle: dataset
+label: 'I agree to the Deposit and Licence Terms and Conditions'
+description: 'By submitting a dataset you agree to the <a href="https://digitalia.phil.muni.cz/en/data-policy/deposit-and-licence-terms-and-conditions" target="_blank">Deposit and Licence Terms and Conditions</a> of Digitalia MUNI ARTS.'
+required: true
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

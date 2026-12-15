@@ -5,23 +5,43 @@ dependencies:
   config:
     - digitalia_muni_entity.digitalia_muni_entity_type.person
     - field.field.digitalia_muni_entity.person.field_affiliation
+    - field.field.digitalia_muni_entity.person.field_contact
     - field.field.digitalia_muni_entity.person.field_corporate_body_name
+    - field.field.digitalia_muni_entity.person.field_department
     - field.field.digitalia_muni_entity.person.field_first_names
     - field.field.digitalia_muni_entity.person.field_last_names
+    - field.field.digitalia_muni_entity.person.field_link
     - field.field.digitalia_muni_entity.person.field_orcid
     - field.field.digitalia_muni_entity.person.field_ror
+  module:
+    - link
 id: digitalia_muni_entity.person.default
 targetEntityType: digitalia_muni_entity
 bundle: person
 mode: default
 content:
+  field_contact:
+    type: basic_string
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
   field_corporate_body_name:
     type: string
     label: inline
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 3
+    weight: 4
+    region: content
+  field_department:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
     region: content
   field_first_names:
     type: string
@@ -39,6 +59,18 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
+  field_link:
+    type: link
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
   field_orcid:
     type: string
     label: inline
@@ -53,7 +85,7 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 4
+    weight: 5
     region: content
 hidden:
   field_affiliation: true

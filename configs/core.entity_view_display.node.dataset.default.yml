@@ -7,9 +7,15 @@ dependencies:
     - field.field.node.dataset.field_abstract
     - field.field.node.dataset.field_agent_relationship
     - field.field.node.dataset.field_alternative_title
+    - field.field.node.dataset.field_appropriate_reuse
     - field.field.node.dataset.field_assessment_type
+    - field.field.node.dataset.field_contributor
+    - field.field.node.dataset.field_creator
     - field.field.node.dataset.field_creators_and_contributors
+    - field.field.node.dataset.field_data_processing
     - field.field.node.dataset.field_data_service
+    - field.field.node.dataset.field_data_type
+    - field.field.node.dataset.field_data_type_description
     - field.field.node.dataset.field_date_accepted
     - field.field.node.dataset.field_date_available
     - field.field.node.dataset.field_date_issued
@@ -17,15 +23,26 @@ dependencies:
     - field.field.node.dataset.field_date_updated
     - field.field.node.dataset.field_date_valid
     - field.field.node.dataset.field_date_withdrawn
+    - field.field.node.dataset.field_description_of_personal_da
     - field.field.node.dataset.field_doi
+    - field.field.node.dataset.field_download_url
+    - field.field.node.dataset.field_edtf_date_accepted
+    - field.field.node.dataset.field_edtf_date_available
     - field.field.node.dataset.field_edtf_date_collected
     - field.field.node.dataset.field_edtf_date_coverage
     - field.field.node.dataset.field_edtf_date_created
+    - field.field.node.dataset.field_edtf_date_issued
+    - field.field.node.dataset.field_edtf_date_submitted
+    - field.field.node.dataset.field_edtf_date_updated
+    - field.field.node.dataset.field_edtf_date_withdrawn
+    - field.field.node.dataset.field_endpoint_url
     - field.field.node.dataset.field_feature_specification
     - field.field.node.dataset.field_feature_type
     - field.field.node.dataset.field_frascati_subject_category
     - field.field.node.dataset.field_funding_reference
+    - field.field.node.dataset.field_inappropriate_reuse
     - field.field.node.dataset.field_instrument
+    - field.field.node.dataset.field_is_new_version_of
     - field.field.node.dataset.field_language
     - field.field.node.dataset.field_license
     - field.field.node.dataset.field_member_of
@@ -33,8 +50,18 @@ dependencies:
     - field.field.node.dataset.field_model
     - field.field.node.dataset.field_object_specification
     - field.field.node.dataset.field_object_type
+    - field.field.node.dataset.field_personal_data
+    - field.field.node.dataset.field_personal_data_legal_basis
+    - field.field.node.dataset.field_personal_data_risk_mitigat
+    - field.field.node.dataset.field_personal_data_risks
+    - field.field.node.dataset.field_publication_year
+    - field.field.node.dataset.field_publisher_dm
+    - field.field.node.dataset.field_quality_assurance
+    - field.field.node.dataset.field_record_relationships
     - field.field.node.dataset.field_related_people
     - field.field.node.dataset.field_related_resource
+    - field.field.node.dataset.field_representativeness
+    - field.field.node.dataset.field_research_questions
     - field.field.node.dataset.field_resource_type
     - field.field.node.dataset.field_series_information
     - field.field.node.dataset.field_subtitle
@@ -42,10 +69,12 @@ dependencies:
     - field.field.node.dataset.field_tags
     - field.field.node.dataset.field_technical_info
     - field.field.node.dataset.field_temporal_subject
+    - field.field.node.dataset.field_terms_agreement
+    - field.field.node.dataset.field_version
     - node.type.dataset
   module:
     - controlled_access_terms
-    - datetime
+    - digitalia_muni_nfield_agent
     - field_group
     - link
     - text
@@ -55,14 +84,18 @@ third_party_settings:
     group_description:
       children:
         - field_abstract
+        - field_research_questions
+        - field_data_type_description
+        - field_table_of_contents
         - field_methods
         - field_series_information
-        - field_table_of_contents
         - field_technical_info
+        - field_appropriate_reuse
+        - field_inappropriate_reuse
       label: Description
       parent_name: ''
       region: content
-      weight: 6
+      weight: 7
       format_type: fieldset
       format_settings:
         classes: ''
@@ -74,38 +107,25 @@ third_party_settings:
         open: false
     group_time_reference:
       children:
+        - field_publication_year
+        - field_edtf_date_issued
         - field_temporal_subject
         - field_edtf_date_coverage
         - field_edtf_date_collected
         - field_edtf_date_created
-        - field_date_submitted
-        - field_date_accepted
-        - field_date_issued
-        - field_date_available
-        - field_date_updated
         - field_date_valid
+        - field_edtf_date_accepted
+        - field_edtf_date_available
+        - field_edtf_date_submitted
+        - field_edtf_date_updated
+        - field_edtf_date_withdrawn
+        - field_date_accepted
+        - field_date_available
+        - field_date_issued
+        - field_date_submitted
+        - field_date_updated
         - field_date_withdrawn
       label: 'Time Reference'
-      parent_name: ''
-      region: content
-      weight: 8
-      format_type: fieldset
-      format_settings:
-        classes: ''
-        show_empty_fields: false
-        id: ''
-        label_as_html: false
-        description: ''
-    group_subject:
-      children:
-        - field_frascati_subject_category
-        - field_tags
-        - field_assessment_type
-        - field_object_type
-        - field_feature_type
-        - field_object_specification
-        - field_feature_specification
-      label: Subject
       parent_name: ''
       region: content
       weight: 9
@@ -116,14 +136,69 @@ third_party_settings:
         id: ''
         label_as_html: false
         description: ''
+    group_subject:
+      children:
+        - field_tags
+        - field_assessment_type
+        - field_object_type
+        - field_object_specification
+        - field_feature_specification
+        - field_frascati_subject_category
+        - field_feature_type
+      label: Subject
+      parent_name: ''
+      region: content
+      weight: 10
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        description: ''
     group_creators_and_contributors:
       children:
-        - field_related_people
-        - field_creators_and_contributors
+        - field_creator
+        - field_contributor
+        - field_publisher_dm
       label: 'Creators and Contributors'
       parent_name: ''
       region: content
-      weight: 7
+      weight: 8
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        description: ''
+    group_distributions:
+      children:
+        - field_data_service
+        - field_endpoint_url
+        - field_download_url
+      label: Distribution
+      parent_name: ''
+      region: content
+      weight: 17
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        description: ''
+    group_personal_data:
+      children:
+        - field_personal_data
+        - field_description_of_personal_da
+        - field_personal_data_legal_basis
+        - field_personal_data_risks
+        - field_personal_data_risk_mitigat
+      label: 'Personal Data'
+      parent_name: ''
+      region: content
+      weight: 12
       format_type: fieldset
       format_settings:
         classes: ''
@@ -155,25 +230,56 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
+  field_appropriate_reuse:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
   field_assessment_type:
     type: entity_reference_label
     label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 31
+    weight: 10
     region: content
-  field_creators_and_contributors:
-    type: entity_reference_entity_view
-    label: hidden
+  field_contributor:
+    type: dm_field_agent_brief
+    label: inline
     settings:
-      view_mode: default
-      link: true
+      name_format: simple_name
+      affiliation: '1'
+      contact: '1'
+      link: '1'
+      note: '1'
+      inline: false
     third_party_settings: {  }
-    weight: 16
+    weight: 18
+    region: content
+  field_creator:
+    type: dm_field_agent_brief
+    label: inline
+    settings:
+      name_format: simple_name
+      affiliation: '1'
+      contact: '1'
+      link: '1'
+      note: '1'
+      inline: false
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  field_data_processing:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 51
     region: content
   field_data_service:
-    type: link
+    type: link_separate
     label: inline
     settings:
       trim_length: 80
@@ -182,82 +288,22 @@ content:
       rel: ''
       target: ''
     third_party_settings: {  }
-    weight: 13
+    weight: 18
     region: content
-  field_date_accepted:
-    type: timestamp
-    label: inline
+  field_data_type:
+    type: entity_reference_label
+    label: above
     settings:
-      date_format: medium
-      custom_date_format: ''
-      timezone: ''
-      tooltip:
-        date_format: long
-        custom_date_format: ''
-      time_diff:
-        enabled: false
-        future_format: '@interval hence'
-        past_format: '@interval ago'
-        granularity: 2
-        refresh: 60
+      link: true
     third_party_settings: {  }
-    weight: 23
+    weight: 6
     region: content
-  field_date_available:
-    type: datetime_default
-    label: inline
-    settings:
-      timezone_override: ''
-      format_type: medium
+  field_data_type_description:
+    type: text_default
+    label: above
+    settings: {  }
     third_party_settings: {  }
-    weight: 25
-    region: content
-  field_date_issued:
-    type: datetime_default
-    label: inline
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings: {  }
-    weight: 24
-    region: content
-  field_date_submitted:
-    type: timestamp
-    label: inline
-    settings:
-      date_format: medium
-      custom_date_format: ''
-      timezone: ''
-      tooltip:
-        date_format: long
-        custom_date_format: ''
-      time_diff:
-        enabled: false
-        future_format: '@interval hence'
-        past_format: '@interval ago'
-        granularity: 2
-        refresh: 60
-    third_party_settings: {  }
-    weight: 22
-    region: content
-  field_date_updated:
-    type: timestamp
-    label: inline
-    settings:
-      date_format: medium
-      custom_date_format: ''
-      timezone: ''
-      tooltip:
-        date_format: long
-        custom_date_format: ''
-      time_diff:
-        enabled: false
-        future_format: '@interval hence'
-        past_format: '@interval ago'
-        granularity: 2
-        refresh: 60
-    third_party_settings: {  }
-    weight: 26
+    weight: 3
     region: content
   field_date_valid:
     type: edtf_default
@@ -269,26 +315,14 @@ content:
       day_format: dd
       year_format: 'y'
     third_party_settings: {  }
-    weight: 27
+    weight: 16
     region: content
-  field_date_withdrawn:
-    type: timestamp
-    label: inline
-    settings:
-      date_format: medium
-      custom_date_format: ''
-      timezone: ''
-      tooltip:
-        date_format: long
-        custom_date_format: ''
-      time_diff:
-        enabled: false
-        future_format: '@interval hence'
-        past_format: '@interval ago'
-        granularity: 2
-        refresh: 60
+  field_description_of_personal_da:
+    type: text_default
+    label: above
+    settings: {  }
     third_party_settings: {  }
-    weight: 28
+    weight: 45
     region: content
   field_doi:
     type: string
@@ -296,7 +330,43 @@ content:
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    weight: 5
+    weight: 4
+    region: content
+  field_download_url:
+    type: link_separate
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 20
+    region: content
+  field_edtf_date_accepted:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  field_edtf_date_available:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
+    weight: 18
     region: content
   field_edtf_date_collected:
     type: edtf_default
@@ -308,7 +378,7 @@ content:
       day_format: dd
       year_format: 'y'
     third_party_settings: {  }
-    weight: 20
+    weight: 14
     region: content
   field_edtf_date_coverage:
     type: edtf_default
@@ -320,7 +390,7 @@ content:
       day_format: dd
       year_format: 'y'
     third_party_settings: {  }
-    weight: 19
+    weight: 13
     region: content
   field_edtf_date_created:
     type: edtf_default
@@ -332,7 +402,67 @@ content:
       day_format: dd
       year_format: 'y'
     third_party_settings: {  }
+    weight: 15
+    region: content
+  field_edtf_date_issued:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_edtf_date_submitted:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
+    weight: 19
+    region: content
+  field_edtf_date_updated:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
+    weight: 20
+    region: content
+  field_edtf_date_withdrawn:
+    type: edtf_default
+    label: inline
+    settings:
+      date_separator: dash
+      date_order: big_endian
+      month_format: mm
+      day_format: dd
+      year_format: 'y'
+    third_party_settings: {  }
     weight: 21
+    region: content
+  field_endpoint_url:
+    type: link_separate
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 19
     region: content
   field_feature_specification:
     type: entity_reference_label
@@ -340,7 +470,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 35
+    weight: 14
     region: content
   field_feature_type:
     type: entity_reference_label
@@ -365,7 +495,14 @@ content:
       view_mode: default
       link: true
     third_party_settings: {  }
-    weight: 10
+    weight: 13
+    region: content
+  field_inappropriate_reuse:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
     region: content
   field_instrument:
     type: entity_reference_entity_view
@@ -376,13 +513,21 @@ content:
     third_party_settings: {  }
     weight: 11
     region: content
+  field_is_new_version_of:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 53
+    region: content
   field_language:
     type: entity_reference_label
     label: inline
     settings:
       link: false
     third_party_settings: {  }
-    weight: 14
+    weight: 15
     region: content
   field_license:
     type: entity_reference_label
@@ -390,7 +535,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 12
+    weight: 16
     region: content
   field_member_of:
     type: entity_reference_label
@@ -405,7 +550,7 @@ content:
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 2
+    weight: 5
     region: content
   field_object_specification:
     type: entity_reference_label
@@ -413,7 +558,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 34
+    weight: 13
     region: content
   field_object_type:
     type: entity_reference_label
@@ -421,16 +566,74 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 32
+    weight: 11
     region: content
-  field_related_people:
-    type: entity_reference_entity_view
-    label: hidden
+  field_personal_data:
+    type: boolean
+    label: above
     settings:
-      view_mode: default
-      link: true
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
     third_party_settings: {  }
-    weight: 15
+    weight: 44
+    region: content
+  field_personal_data_legal_basis:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 46
+    region: content
+  field_personal_data_risk_mitigat:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 48
+    region: content
+  field_personal_data_risks:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 47
+    region: content
+  field_publication_year:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_publisher_dm:
+    type: dm_field_agent_brief
+    label: inline
+    settings:
+      name_format: simple_name
+      affiliation: '1'
+      contact: '1'
+      link: '1'
+      note: '1'
+      inline: false
+    third_party_settings: {  }
+    weight: 19
+    region: content
+  field_quality_assurance:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 50
+    region: content
+  field_record_relationships:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 49
     region: content
   field_related_resource:
     type: entity_reference_entity_view
@@ -439,7 +642,21 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
-    weight: 15
+    weight: 14
+    region: content
+  field_representativeness:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 52
+    region: content
+  field_research_questions:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
     region: content
   field_resource_type:
     type: entity_reference_label
@@ -447,14 +664,14 @@ content:
     settings:
       link: false
     third_party_settings: {  }
-    weight: 4
+    weight: 5
     region: content
   field_series_information:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 3
+    weight: 6
     region: content
   field_subtitle:
     type: string
@@ -469,7 +686,7 @@ content:
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 5
+    weight: 4
     region: content
   field_tags:
     type: entity_reference_label
@@ -477,14 +694,14 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 30
+    weight: 7
     region: content
   field_technical_info:
     type: text_default
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 6
+    weight: 7
     region: content
   field_temporal_subject:
     type: entity_reference_label
@@ -492,19 +709,50 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 18
+    weight: 12
+    region: content
+  field_terms_agreement:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 54
+    region: content
+  field_version:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 17
     region: content
   media_of_entity_view_1:
     settings: {  }
     third_party_settings: {  }
-    weight: 16
+    weight: 18
     region: content
 hidden:
   body: true
   did_image: true
+  display_media_entity_view_1: true
+  display_media_entity_view_3: true
+  display_media_original_download: true
+  display_media_service_file: true
+  display_media_thumbnail: true
   field_agent_relationship: true
+  field_creators_and_contributors: true
+  field_date_accepted: true
+  field_date_available: true
+  field_date_issued: true
+  field_date_submitted: true
+  field_date_updated: true
+  field_date_withdrawn: true
   field_gemini_uri: true
   field_model: true
+  field_related_people: true
   islandora_fits_checksum: true
   langcode: true
   links: true
