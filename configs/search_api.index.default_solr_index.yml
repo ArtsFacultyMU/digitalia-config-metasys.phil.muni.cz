@@ -1,6 +1,6 @@
 uuid: 2aaf0b31-2628-4b44-9ce3-73b3d4d7c7c4
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - core.entity_view_mode.node.search_index

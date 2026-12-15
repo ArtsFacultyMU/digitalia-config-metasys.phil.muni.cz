@@ -1,6 +1,6 @@
 uuid: 0773df63-f2b4-4aac-92f0-248d01a45764
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.subjects

@@ -1,6 +1,6 @@
 uuid: 50bd2112-c7b9-46b7-a585-098c757ab758
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.temporal_subject

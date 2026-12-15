@@ -1,6 +1,6 @@
 uuid: cb383e33-db5b-452b-90ba-2552f245bf52
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.publisher

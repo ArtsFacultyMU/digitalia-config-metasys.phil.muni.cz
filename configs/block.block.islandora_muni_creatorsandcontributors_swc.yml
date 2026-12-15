@@ -1,6 +1,6 @@
 uuid: 65f958b2-b9ee-4107-a0f7-ebfb658b7f81
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.creators_and_contributors_swc

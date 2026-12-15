@@ -1,6 +1,6 @@
 uuid: 3109fd57-1ef4-4cd5-aa8f-9c12e41e5044
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.resource_type

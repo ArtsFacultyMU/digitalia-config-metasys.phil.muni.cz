@@ -1,6 +1,6 @@
 uuid: 34d0fb43-e31a-4639-aafe-5d53d3b99f63
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.subject_temporal_swc

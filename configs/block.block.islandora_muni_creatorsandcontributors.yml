@@ -1,6 +1,6 @@
 uuid: 544e5235-ce17-44b8-9a91-1f34d7263852
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.creators_and_contributors

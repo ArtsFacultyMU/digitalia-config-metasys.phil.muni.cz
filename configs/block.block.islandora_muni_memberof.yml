@@ -1,6 +1,6 @@
 uuid: 3fd01f19-06f6-4f58-a6a1-b0d3e4939ff7
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.member_of

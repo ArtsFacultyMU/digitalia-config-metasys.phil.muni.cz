@@ -1,6 +1,6 @@
 uuid: c9f3f498-91e0-44c5-a9a1-e9c84564a9d9
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.physical_form_swc

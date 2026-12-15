@@ -1,6 +1,6 @@
 uuid: e71e3825-be2e-41bf-85b5-28069cece0c3
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.year_swc

@@ -1,6 +1,6 @@
 uuid: 0bc6ed61-44e1-482a-a449-112fb3cc1b39
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.year

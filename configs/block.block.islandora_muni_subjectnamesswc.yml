@@ -1,6 +1,6 @@
 uuid: 41440052-58ef-4e7b-ad82-1126f17ab664
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - facets.facet.subject_names_swc
