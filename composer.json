@@ -203,6 +203,10 @@
 		"Use 'eduperson_entitlement' as source for group mappings": "./patches/OpenIDConnect-3.0.0-alpha9.patch",
 		"textfield -> textarea": "./patches/OpenIDConnectSettingsForm.patch"
             },
+            "drupal/gin": {
+		"Fix missing help text icon": "./patches/gin_form-element.html.twig.patch",
+		"Fix description toggle": "./patches/gin_toggle-dependency-fix.patch"
+            },
             "drupal/csvfile_formatter": {
                 "Add dynamic csv file parameters": "./patches/CSVFileFormatter.patch",
                 "Add dynamic csv file parameters 2": "./patches/DataTablesSettingsForm.patch"
